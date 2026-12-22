@@ -1,0 +1,3 @@
+id,source_hash,target
+lua_saveload#root.p[1].k[12],6bdb734b5446e5c5,Dados salvos corrompidos
+lua_saveload#root.p[1].k[15],f9508eca1a41e16e,Carregando...

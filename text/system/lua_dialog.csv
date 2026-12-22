@@ -1,0 +1,26 @@
+id,source_hash,target
+lua_dialog#root.k[65],4bc1519988f146ba,"Ocorreu um erro. Se repetir,\nacesse o suporte:\nhttps://www.nintendo.co.jp/support/switch/"
+lua_dialog#root.k[67],63c32c23c3a72eb1,\nVoltar à Tela de título?\nDeseja continuar?
+lua_dialog#root.k[69],c149a5729b438891,\nVoltar à seleção de cenário?\nDeseja continuar?
+lua_dialog#root.k[71],a36b18a1c5c84447,\nVoltar à seleção de personagem?\nDeseja continuar?
+lua_dialog#root.k[73],e7de2191b92b2334,\nVoltar à seleção de família?\nDeseja continuar?
+lua_dialog#root.k[75],34a8a0f47426ca01,“#s1 #s0”\nConcluir a entrada de nome?\nDeseja continuar?
+lua_dialog#root.k[78],f26d92135370a025,“#s1 #s0”\nUsar o mesmo nome da última vez?\nDeseja continuar?
+lua_dialog#root.k[80],8b162b067bff97e2,\nRedefinir as configurações do sistema?
+lua_dialog#root.k[82],78377eaa97f9c0be,\nRedefinir as configurações de volume?
+lua_dialog#root.k[84],ad98c78a0b489078,\nRedefinir as configurações de voz?
+lua_dialog#root.k[86],94b8d11b1de153ca,\nRedefinir as vozes do sistema?
+lua_dialog#root.k[88],161c4d2d729cb0ef,\nRedefinir a configuração dos botões?
+lua_dialog#root.k[90],af9633ed429ec3c6,\nSalvar os dados?\nDeseja continuar?
+lua_dialog#root.k[92],516c465248509d0a,\nSobrescrever estes dados salvos?\nDeseja continuar?
+lua_dialog#root.k[94],7fda271f16b47e3e,\nSalvo com sucesso.
+lua_dialog#root.k[96],36bd0435534aeb2f,\nCarregar estes dados salvos?\nDeseja continuar?
+lua_dialog#root.k[98],f64d7a29238445e7,\nCarregado com sucesso.
+lua_dialog#root.k[100],141613c4b32bc477,\nVoltar para esta cena?\nDeseja continuar?
+lua_dialog#root.k[102],afc5824ac1139d3b,\nSalvando dados do sistema.\nNão feche o jogo nem desligue o console.
+lua_dialog#root.k[104],3f0e5b1944ca5474,\nFazer salvamento rápido?\nDeseja continuar?
+lua_dialog#root.k[106],d62a91d82379ee36,\nFazer carregamento rápido?\nDeseja continuar?
+lua_dialog#root.k[108],2eb31333f86a6f62,\nNão há dados para carregamento rápido.
+lua_dialog#root.k[110],922240ca8aa1a056,\nEncerrar este evento?
+lua_dialog#root.k[112],3edfe643a1356aff,\nVoltar à seleção de Título?\nDeseja continuar?
+lua_dialog#root.k[114],4e9b30ecae28e6af,\nAssistir ao prólogo?

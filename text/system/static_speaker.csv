@@ -1,0 +1,178 @@
+id,source_hash,target
+static_speaker#0001,c650fdc9aa2a86db,#Name[2]
+static_speaker#0002,6a0c0924efe08f63,Ayato
+static_speaker#0003,56496c1afe1fb059,Kanato
+static_speaker#0004,b1b817447078219f,Laito
+static_speaker#0005,0f96ecf99261fdaa,Shu
+static_speaker#0006,96a45240dd8a385d,Reiji
+static_speaker#0007,60ee256ebdc30dc7,Subaru
+static_speaker#0008,e3e17b971020739a,Ruki
+static_speaker#0009,fe95074850e85069,Kou
+static_speaker#0010,65643e5d3c319969,Yuma
+static_speaker#0011,f7faa3947a71c6b5,Azusa
+static_speaker#0012,e925cc9e5b75b45f,Carla
+static_speaker#0013,fc7931c25e37b8b1,Shin
+static_speaker#0014,a4ba5f39f17946d0,Kino
+static_speaker#0015,2d286a0551b57a93,Karlheinz
+static_speaker#0016,f8dfbb84ec3f0fef,Eva?
+static_speaker#0017,3fe3a9d5ff5031b4,???
+static_speaker#0018,3fe3a9d5ff5031b4,???
+static_speaker#0019,3fe3a9d5ff5031b4,???
+static_speaker#0020,3fe3a9d5ff5031b4,???
+static_speaker#0021,3fe3a9d5ff5031b4,???
+static_speaker#0022,3fe3a9d5ff5031b4,???
+static_speaker#0023,3fe3a9d5ff5031b4,???
+static_speaker#0024,3fe3a9d5ff5031b4,???
+static_speaker#0025,3fe3a9d5ff5031b4,???
+static_speaker#0026,3fe3a9d5ff5031b4,???
+static_speaker#0027,3fe3a9d5ff5031b4,???
+static_speaker#0028,3fe3a9d5ff5031b4,???
+static_speaker#0029,3fe3a9d5ff5031b4,???
+static_speaker#0030,3fe3a9d5ff5031b4,???
+static_speaker#0031,6994f4b0b07cc08d,Ayato e Subaru
+static_speaker#0033,bdf8583013181ba5,Sócrates
+static_speaker#0034,3fe3a9d5ff5031b4,???
+static_speaker#0036,5306c99fe4e28191,Garoto mal-humorado
+static_speaker#0037,881a832f1f8feb27,Homem de chapéu
+static_speaker#0038,d0f5c4bac7c72dcc,Homem de óculos
+static_speaker#0039,0d4a0686100f4177,Homem de olhar feroz
+static_speaker#0040,ad6f5a18b22c4c0b,Homem corpulento
+static_speaker#0041,ede96ffe41f78ff6,Homem com cicatrizes
+static_speaker#0042,ff789ded69882dd2,Homem de cabelo longo
+static_speaker#0043,135ccb5e7ee22918,Homem simpático
+static_speaker#0044,94b0db19cef7a7b6,Homem animado
+static_speaker#0046,e537d1fbbdf26e44,Alguém familiar
+static_speaker#0047,e537d1fbbdf26e44,Alguém familiar
+static_speaker#0048,e537d1fbbdf26e44,Alguém familiar
+static_speaker#0049,e537d1fbbdf26e44,Alguém familiar
+static_speaker#0051,7c97d8809559922d,Valentão A
+static_speaker#0052,9b02275ef33b14a6,Valentão B
+static_speaker#0053,1961909cb0487c19,Garota A
+static_speaker#0054,aa4e5b25aa144619,Garota B
+static_speaker#0055,ca4c64d9ae27fa4a,Pai
+static_speaker#0056,90211cfe437ab32e,Transeunte 2
+static_speaker#0057,12c8d371536dc314,Sacerdote
+static_speaker#0058,581c093826b07c45,Padre
+static_speaker#0059,a7c639356d5ca178,Familiar
+static_speaker#0060,feee9e75cb6cc251,Mordomo
+static_speaker#0061,f1034df72c4f1b8f,Homem 2
+static_speaker#0062,8b644590e842a1e1,Mulher 1
+static_speaker#0063,29f2fb87e6e2de05,Professora
+static_speaker#0064,7c7e8fb78cfc7ad8,Professor
+static_speaker#0065,2ed99c463a5b2128,Atendente
+static_speaker#0066,56c5cf5d384bddf6,Aluna
+static_speaker#0067,4a99aaa1c2ffbd7a,Reprodutor
+static_speaker#0068,94f6341470d47251,Prof. de Matemática
+static_speaker#0069,1048081b3e17b6e1,Babá
+static_speaker#0070,3fc0b37796112ede,Beatrix
+static_speaker#0071,749ca46754901e09,Garoto
+static_speaker#0072,24d8d29ad645e04b,Edgar
+static_speaker#0073,4d02063e71893cf8,Curioso
+static_speaker#0074,9bc232046baa0f76,Prof. de História
+static_speaker#0075,e5150d0a0c03f7be,Motorista
+static_speaker#0076,6fb0aaad480ac6a8,Criança
+static_speaker#0077,a3490da3de19cdbd,Aluna A
+static_speaker#0078,762bb5af0db9cb3f,Aluna B
+static_speaker#0079,6d119cbd2f66cb9b,Seiji
+static_speaker#0080,2232d91ef9d6a1c3,Vampiro A
+static_speaker#0081,f76288ffbc6275d5,Vampiro B
+static_speaker#0082,f76288ffbc6275d5,Vampiro B
+static_speaker#0083,0e9ed7f76c70e3fd,Delinquente A
+static_speaker#0084,2684d881ff264f1c,Delinquente B
+static_speaker#0085,c7f8a3d24a5a602b,Delinquente C
+static_speaker#0086,8760902df0b5c88f,Colega A
+static_speaker#0087,b7eb952cab88ce95,Colega B
+static_speaker#0088,0a5b4c8e33b88bb1,Aluno do 1º ano
+static_speaker#0089,50ca0775366b2aec,Christa
+static_speaker#0090,db8fa6c1617bbf8f,Mulher 2
+static_speaker#0091,4dd197df578b2115,Paquerador
+static_speaker#0092,fb7f12a177f32fa9,Homem 1
+static_speaker#0093,2444ee392f36bded,Teddy
+static_speaker#0094,8cd848a227d67249,Transeunte 1
+static_speaker#0095,945531f97ab1c251,Transeunte A
+static_speaker#0096,4a7fb6a13944a3d2,Transeunte B
+static_speaker#0097,2480af67445a80f7,Homem A
+static_speaker#0098,149ed779aed6f863,Aluno A
+static_speaker#0099,24f9bdc815ebb29f,Alto-falante
+static_speaker#0100,cd98e43da31bb1b9,Professor
+static_speaker#0101,0759de718c3130be,Richter
+static_speaker#0102,01d7a2f692506f5d,Cordelia
+static_speaker#0103,46ce092cd9cf3122,#Name[2]?
+static_speaker#0104,ba6db5d793f5fb3c,Subaru e #Name[2]
+static_speaker#0105,3fe3a9d5ff5031b4,???
+static_speaker#0106,5ee5f8972d7aebe3,Reinhardt
+static_speaker#0107,e033711952ea8375,Hilde
+static_speaker#0108,56aa438213676791,Reinhardt?
+static_speaker#0109,17e5a66b07fbcdbc,Lux
+static_speaker#0110,7ad52f6814ebad19,Bear
+static_speaker#0111,1730cd19a3960108,Melissa
+static_speaker#0112,7317597caeeae9da,Justin
+static_speaker#0113,82fdeefccac96c12,Christina
+static_speaker#0114,44b68c6e5d816502,Alfred
+static_speaker#0115,009f888da254d71d,Bispo
+static_speaker#0116,76488bb67874a64f,Empregada 3
+static_speaker#0117,0ff56d2ba2e89dd0,Estudante
+static_speaker#0118,9d9653cb7d6b5839,Empregada
+static_speaker#0119,e5150d0a0c03f7be,Motorista
+static_speaker#0120,ffd311aebc246052,Fã do Kou A
+static_speaker#0121,5bbc82236a3738df,Fã do Kou B
+static_speaker#0122,4e4980b202db0127,Voz feminina
+static_speaker#0123,d626ecafe6c45ab6,Filme
+static_speaker#0124,efa1c45fbc1309c7,Empregada 2
+static_speaker#0125,447a3718316c72f9,Senhorio
+static_speaker#0126,d9ba7077f8dc8a02,Jovem da floricultura
+static_speaker#0127,bdaa71beb3de5656,Florista
+static_speaker#0128,39a543128353cb04,Nobre
+static_speaker#0129,a492ce11f66556e9,Cliente da floricultura
+static_speaker#0130,fe89b5edf0586b05,Aluna do 3º ano A
+static_speaker#0131,c16fb55e82fa795a,Aluna do 3º ano B
+static_speaker#0132,334daade5fb77651,Dama nobre A
+static_speaker#0133,40697ca3efbeef6c,Menina nobre A
+static_speaker#0134,26e5bbec5164375e,Transeunte
+static_speaker#0135,d606dafce9458c12,Mulher A
+static_speaker#0136,0e97eb3f80c6e869,Mulher B
+static_speaker#0137,bd57956796576c7c,Aluno do 3º ano A
+static_speaker#0138,122c7443df59949b,Aluno do 3º ano B
+static_speaker#0139,169a667ffa255769,Dama nobre B
+static_speaker#0140,8eb187f5ae1a6624,Dama nobre C
+static_speaker#0141,beafcdd2748fb860,Homem A
+static_speaker#0142,3291391463ad7b96,Aluna do 2º ano A
+static_speaker#0143,b8d4d5559f2f83b5,Aluna do 2º ano B
+static_speaker#0144,466c5dabea98f704,Aluna do 1º ano
+static_speaker#0145,df194452d1619e2b,Professor
+static_speaker#0146,92c9bcf79a822b92,Empregada 1
+static_speaker#0147,e91d1b7eb13a48fe,Servo A
+static_speaker#0148,d78610a99a3d3a5d,Prof. de Hist. Geral
+static_speaker#0149,1a591f792ee8a8cf,Servo B
+static_speaker#0150,ce9237c659436673,Servo C
+static_speaker#0151,ee1df6c3b85b6d52,Órfão B
+static_speaker#0152,6d2d5b6294ad9a46,Órfão C
+static_speaker#0153,156cdd2e103a8762,Func. do orfanato A
+static_speaker#0154,8f52680c26eaa88f,Diretor do orfanato
+static_speaker#0155,2cbe1bf8e2910775,Func. do orfanato B
+static_speaker#0156,2c5f0b3a81b693a1,Lojista
+static_speaker#0157,80c889e7c8a31ead,Nobre A
+static_speaker#0158,e9291c8a0748fb40,Garota
+static_speaker#0159,0c2c6df37500eca5,Homem bêbado A
+static_speaker#0160,cdf2aaa98447839a,Homem bêbado B
+static_speaker#0161,a7a03f9f8d17c347,Homem na rua A
+static_speaker#0162,7e03d0a859333c97,Oficial
+static_speaker#0163,1e0fb7bad2b35deb,Criança
+static_speaker#0164,31e267066ca98b61,Mãe
+static_speaker#0165,83484acf98788775,Homem fardado
+static_speaker#0166,fdce09d487ca08c7,Conde
+static_speaker#0167,5474c5dcd3d0eba6,Repórter
+static_speaker#0168,387af7570adab542,Apresentador
+static_speaker#0169,c343e86ac4cd6e66,Fã do Kou C
+static_speaker#0170,f378661a972380c8,Prof. do 3º ano
+static_speaker#0171,ff4eb8f1c242dc78,Todos
+static_speaker#0172,39e7b0325ec205fa,Órfão A
+static_speaker#0173,3785ea88ff20d6b0,Chefe da gangue
+static_speaker#0174,582eb377e6eb9b42,Aluno B
+static_speaker#0175,94c9bc7e09feaa19,Comparsa A
+static_speaker#0176,2f29b9aaf51d724b,Comparsa B
+static_speaker#0177,6aa853689b68a331,Membro de gangue A
+static_speaker#0178,a4129bdd00a285a2,Membro de gangue B
+static_speaker#0179,bf54eaac0cbfb3df,Mulher na rua A
+static_speaker#0180,c6ab0f59a7e2a58d,Policial
+static_speaker#0181,5fe07d955294ea2c,Comerciante

@@ -1,0 +1,7 @@
+id,source_hash,target
+lua_systemmenu#root.k[38],06438511b26fdad9,Salvar o progresso
+lua_systemmenu#root.k[39],b6a7becaa6fc5854,Carregar dados salvos
+lua_systemmenu#root.k[40],54256537e3851dd5,Ver status atual
+lua_systemmenu#root.k[41],7fb9b33a0d6a80b3,Ajustar Opções
+lua_systemmenu#root.k[42],1f8843c46d49e80c,Voltar à seleção de cena
+lua_systemmenu#root.k[43],542fa51297175c2a,Voltar à Tela de título

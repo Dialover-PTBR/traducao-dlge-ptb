@@ -1,0 +1,26 @@
+id,source_hash,target
+lua_keyhelp#root.k[27],df3535a64718d11c,Confirmar
+lua_keyhelp#root.k[29],75fca1d94916da77,Avançar
+lua_keyhelp#root.k[31],8fc7f899161b2076,Voltar
+lua_keyhelp#root.k[33],e721d064de4863b2,Escolher
+lua_keyhelp#root.k[35],3f0ef26076c0f4ce,Alternar
+lua_keyhelp#root.k[37],5ed962917eba09e6,Redefinir
+lua_keyhelp#root.k[39],c08b93177e16fe4b,Resultado
+lua_keyhelp#root.k[41],8f26d438109c8774,Sair
+lua_keyhelp#root.k[43],d25e1490afd4cf2d,Tocar
+lua_keyhelp#root.k[45],6ec4ad39a44719e4,Rebobinar
+lua_keyhelp#root.k[47],15997d5a91cc8eb4,Ir ao jogo
+lua_keyhelp#root.k[49],3e1f1ec81fe40cc6,Trocar pers.
+lua_keyhelp#root.k[51],586bce3fb9be3b7b,Mudar pers.
+lua_keyhelp#root.k[53],3c4859ba7f55f9ca,Guia On/Off
+lua_keyhelp#root.k[55],9eccdca31ee358be,Próximo
+lua_keyhelp#root.k[57],e9e691842e57635e,Variações
+lua_keyhelp#root.k[59],ca4d973c0b006b75,Parar
+lua_keyhelp#root.k[61],20db9f87b8606c53,Confirmar
+lua_keyhelp#root.k[63],d3c7a53f78c3b3ec,Mudar pág.
+lua_keyhelp#root.k[65],e9653dc3edcbc072,Apagar
+lua_keyhelp#root.k[67],014268dedb8b43de,Ao Título
+lua_keyhelp#root.k[69],656987c9ba794f90,Rolar
+lua_keyhelp#root.k[71],ffc35048dd5f79f2,Zoom
+lua_keyhelp#root.k[73],e1832f1dd86d83cb,Menu
+lua_keyhelp#root.k[75],30672835496bc409,Ajuda

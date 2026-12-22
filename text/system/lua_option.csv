@@ -1,0 +1,23 @@
+id,source_hash,target
+lua_option#root.k[97],3ea91381f55116ca,Velocidade do texto
+lua_option#root.k[99],926863a01f50b62e,Velocidade do modo Auto
+lua_option#root.k[101],2d6319fa1e9a7bd4,Parar Auto nas escolhas
+lua_option#root.k[103],103df1281931ca21,Pular só lido ou tudo
+lua_option#root.k[105],36688b20766ea511,Velocidade ao Pular
+lua_option#root.k[107],83577c18ca97b5bc,Parar Pular nas escolhas
+lua_option#root.k[109],09c31ffcd376d99a,Exibir a protagonista
+lua_option#root.k[111],624a6ba3826e2d50,Ativar toque na imagem
+lua_option#root.k[113],f79a4d3b5c829828,Volume das vozes
+lua_option#root.k[115],050242b78c95937a,Volume da BGM
+lua_option#root.k[117],5c28c57be1d45cb7,Volume dos efeitos (cena)
+lua_option#root.k[119],f12ca80be17f5c15,Efeitos sonoros do sistema
+lua_option#root.k[133],39a68293e34c13bd,Botão do menu de sistema
+lua_option#root.k[135],415d3b7948aea4dd,Botão do Histórico
+lua_option#root.k[137],7712e64bf3f80bd1,Botão de Salvar rápido
+lua_option#root.k[139],27cc24b00f2bd3d1,Botão de Carregar rápido
+lua_option#root.k[141],8041617fba34ce80,Botão de Auto e Pular
+lua_option#root.k[142],036367364e052d93,Botão do modo Pular
+lua_option#root.k[144],0f683a06d481bbc7,Botão do modo Auto
+lua_option#root.k[146],df8656160ce0487a,Alternar lido e não lido
+lua_option#root.p[15].k[18],f40e1dd3191c4246,Voz por personagem
+lua_option#root.p[21].k[38],8960473750cad6cb,Voz de sistema/personagem

@@ -1,0 +1,26 @@
+name: Validate Translation PR
+
+on:
+  pull_request:
+    paths:
+      - 'text/**/*.csv'
+      - 'textures/**'
+      - 'manifest.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: Dialover-PTBR/stcm2l-bea-patcher
+          path: .patcher
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run PR validator
+        run: |
+          PYTHONPATH=.patcher python -m tools.release.validate_pr . --skip-manifest
